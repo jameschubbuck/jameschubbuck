@@ -1,1 +1,1 @@
-I'm using [codeberg](codeberg.org/jameschubbuck) now.
+I'm using [codeberg](https://codeberg.org/jameschubbuck) now.
