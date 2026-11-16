@@ -1,20 +1,8 @@
-<h1 align="center">ABOUT: JAMES CHUBBUCK</h1>
- 
-<table align="center">
-  <tr>
-    <td>
-<pre>
-<b>$ whoami</b>
-james.chubbuck
-<b>$ !$ --verbose</b>
-Aspiring engineer @ Stanford University. Reputedly
-competent programmer and avid open source enthusiast.
-</pre>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://jameschubbuck.com"><b>jameschubbuck.com &nbsp;⟶</b></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://jameschubbuck.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+      <img src="assets/card-light.svg" width="456" alt="ABOUT: JAMES CHUBBUCK. Aspiring engineer @ Stanford University. Reputedly competent programmer and avid open source enthusiast. Visit jameschubbuck.com">
+    </picture>
+  </a>
+</p>
